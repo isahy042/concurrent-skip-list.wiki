@@ -1,5 +1,5 @@
-### 15-418/15-618: Parallel Computer Architecture and Programming, Fall 2024
-### Isa L & Raghu R
+15-418/15-618: Parallel Computer Architecture and Programming, Fall 2024
+Isa L & Raghu R
 
 ## Summary
 We will implement versions of skip lists that support efficient concurrent insertions, deletions, and lookups. Our project focuses on optimizing these implementations for high throughput and low-latency access, and benchmarking their performance against each other on multi-core CPUs. The three versions of the skip list will be parallelized using three different methods: coarse-grained locks, fine-grained locks, and lock-free atomic synchronization primitives

@@ -26,10 +26,10 @@ By tackling these challenges, the project aims to deepen our understanding of pa
 
 ## Resources
 
-We will start implementation from scratch on multi-core CPUs. We will be referencing the resources listed below
+We will start implementation from scratch on multi-core CPUs using native C++. We will be referencing the resources listed below
 
-##Goals and Deliverables
-###Plan to Achieve
+## Goals and Deliverables
+### Plan to Achieve
 * Implement 2 versions of parallelized skip list. Once using locks, and one lock free.
 * Develop scripts to test the performance and verify the correctness of the skip list implementations.
 ###Hope to Achieve
@@ -37,10 +37,10 @@ We will start implementation from scratch on multi-core CPUs. We will be referen
 * Benchmark our implementations against other C++ libraries that offer similar concurrent data structure solutions to gain a comparative performance perspective.
 ###Deliverables
 * Provide detailed visualizations of the performance metrics of different skip list versions. These displays will include:
-* * Latency and Throughput Graphs
-* * Scalability Analysis
-* * Memory Usage and Contention Graphs
-* * Comparison Summary
+** Latency and Throughput Graphs
+** Scalability Analysis
+** Memory Usage and Contention Graphs
+** Comparison Summary
 * A condensed description of each algorithm used in the skip list implementations, emphasizing their unique characteristics, advantages, and potential trade-offs
 
 ## Platform Choice

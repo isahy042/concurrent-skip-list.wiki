@@ -32,10 +32,10 @@ deliverables by our poster session. Our updated schedule is as follows
 | **Week 2**| Nov 18 - 24      | - Data structure simulation correctness verification | Raghu |Done|
 || Nov 18 - 24      | - Implement Coarse-Grained Lock Skip List  | Isa |Done|
 | **Week 3**| Nov 25 - Dec 1   | - Project Milestone Report | Raghu|Done|
-|**Week 4** | Dec 2 - 4   | - Implement Lock-Free Skip List | Isa & Raghu |In Progress|
-|| Dec 2 - 4      | - Implement Fine-Grained Lock Skip List  | Raghu |In Progress|
-|| Dec 2 - 4  | - Benchmarking Script |Isa ||
-|| Dec 5 - 8        | - Benchmarking and Performance Analysis |Isa & Raghu||
+|**Week 4** | Dec 2 - 5   | - Implement Lock-Free Skip List | Isa & Raghu |In Progress|
+|| Dec 2 - 5      | - Implement Fine-Grained Lock Skip List  | Raghu |In Progress|
+|| Dec 2 - 5  | - Benchmarking Script |Isa ||
+|| Dec 6 - 8        | - Benchmarking and Performance Analysis |Isa & Raghu||
 |**Week 5**| Dec 9 - 13        | - Poster |Isa & Raghu||
 | | Dec 9 - 15       | - Final Project Report |Isa & Raghu||
 

@@ -9,19 +9,18 @@ We will implement versions of skip lists that support efficient concurrent inser
 
 Proposal: [Concurrent Skip List | Proposal](https://github.com/isahy042/concurrent-skip-list/wiki/Concurrent-Skip-List-%7C-Proposal)
 
-## Schedule
-| **Week**  | **Dates**        | **Tasks**                                                                 | **Members**        |
-|-----------|------------------|---------------------------------------------------------------------------|--------------------|
-| **Week 1**| Nov 11 - 13  | - Research Topic   | Isa & Raghu|
-|| Nov 11 - 13   | - Project Proposal | Isa |
-|| Nov 14 - 17   | - Data structure simulation Script and Code    | Isa |
-|| Nov 14 - 17   | - Implement Linear Skip List    | Isa |
-| **Week 2**| Nov 18 - 24      | - Data structure simulation correctness verification | Raghu |
-|| Nov 18 - 24      | - Implement Coarse-Grained Lock Skip List | Isa |
-|| Nov 18 - 24      | - Implement Fine-Grained Lock Skip List   | Raghu |
-| **Week 3**| Nov 25 - Dec 1   | - Implement Lock-Free Skip List | |
-|| Nov 25 - Dec 1   | - Benchmarking Script | |
-| **Week 4**| Dec 2 - 8        | - Benchmarking and Performance Analysis ||
-||Dec 4   | - Project Milestone Report |
-|| Dec 2 - 13        | - Poster ||
-| **Week 5**| Dec 9 - 15       | - Final Project Report Submission ||
+| **Week**  | **Dates**        | **Tasks**                                                                 | **Members**        | **Status**        |
+|-----------|------------------|---------------------------------------------------------------------------|--------------------|-------------------|
+| **Week 1**| Nov 11 - 13  | - Research Topic   | Isa & Raghu| Done|
+|| Nov 11 - 13   | - Project Proposal | Isa |Done|
+|| Nov 14 - 17   | - Data structure simulation Script and Code    | Isa |Done|
+|| Nov 14 - 17   | - Implement Linear Skip List    | Isa |Done|
+| **Week 2**| Nov 18 - 24      | - Data structure simulation correctness verification | Raghu |Done|
+|| Nov 18 - 24      | - Implement Coarse-Grained Lock Skip List  | Isa |Done|
+| **Week 3**| Nov 25 - Dec 1   | - Project Milestone Report | Raghu|Done|
+|**Week 4** | Dec 2 - 4   | - Implement Lock-Free Skip List | Isa & Raghu |In Progress|
+|| Dec 2 - 4      | - Implement Fine-Grained Lock Skip List  | Raghu |In Progress|
+|| Dec 2 - 4  | - Benchmarking Script |Isa ||
+|| Dec 5 - 8        | - Benchmarking and Performance Analysis |Isa & Raghu||
+|**Week 5**| Dec 9 - 13        | - Poster |Isa & Raghu||
+| | Dec 9 - 15       | - Final Project Report |Isa & Raghu||

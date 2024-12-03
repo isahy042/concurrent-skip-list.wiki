@@ -43,8 +43,23 @@ deliverables by our poster session. Our updated schedule is as follows
 
 ### Goals
 
+Plan to Achieve
+* Implement three versions of the parallelized skip list: coarse-grained lock, fine-grained lock, and lock-free.
+* Develop scripts to test the performance and verify the correctness of the skip list implementations.
 
-### Poster Session 
+All plan to achieve goals will be completed.
+
+Hope to Achieve
+* Implement an additional version of a parallelized skip list, and benchmark its performance against the other three. 
+  * Potentially based on one of the unused related publications detailing fine-grained lock skip list implementations
+* Benchmark our implementations against other C++ libraries that offer similar concurrent data structure solutions to gain a comparative performance perspective.
+
+We will potentially have time to complete one of the hope to achieve goals
+
+
+### Deliverables
+
+We are ontrack for all the deliverables.
 
 In the poster
 session, we first aim to provide graphics that illustrate the Skip List data structure.

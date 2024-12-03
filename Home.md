@@ -19,9 +19,9 @@ Proposal: [Concurrent Skip List | Proposal](https://github.com/isahy042/concurre
 | **Week 2**| Nov 18 - 24      | - Data structure simulation correctness verification | Raghu |
 || Nov 18 - 24      | - Implement Coarse-Grained Lock Skip List | Isa |
 || Nov 18 - 24      | - Implement Fine-Grained Lock Skip List   | Raghu |
-| **Week 3**| Nov 25 - 27   | - Project Milestone Report ||
-|| Nov 25 - Dec 1   | - Implement Lock-Free Skip List | |
+| **Week 3**| Nov 25 - Dec 1   | - Implement Lock-Free Skip List | |
 || Nov 25 - Dec 1   | - Benchmarking Script | |
 | **Week 4**| Dec 2 - 8        | - Benchmarking and Performance Analysis ||
+||Dec 4   | - Project Milestone Report |
 || Dec 2 - 13        | - Poster ||
 | **Week 5**| Dec 9 - 15       | - Final Project Report Submission ||

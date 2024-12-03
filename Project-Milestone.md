@@ -15,7 +15,7 @@ which we can base our implementations from. Moreover, we have finished the
 implementation of a coarse-grained skip list and an implementation of a
 fine-grained skip-list is almost complete.
 
-## Progress 
+## Progress & Updated Schedule
 
 With respect to our established timeline, we are slightly behind schedule mainly with respect
 to the implementation of the lock-free skip-list. This divergence from our schedule
@@ -39,7 +39,12 @@ deliverables by our poster session. Our updated schedule is as follows
 |**Week 5**| Dec 9 - 13        | - Poster |Isa & Raghu||
 | | Dec 9 - 15       | - Final Project Report |Isa & Raghu||
 
-## Poster Session
+## Goals & Deliverables Progress
+
+### Goals
+
+
+### Poster Session 
 
 In the poster
 session, we first aim to provide graphics that illustrate the Skip List data structure.

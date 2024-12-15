@@ -19,10 +19,10 @@ Milestone Report: [Concurrent Skip List | Project Milestone](https://github.com/
 || Nov 14 - 17   | - Implement Linear Skip List    | Isa |Done|
 | **Week 2**| Nov 18 - 24      | - Data structure simulation correctness verification | Raghu |Done|
 || Nov 18 - 24      | - Implement Coarse-Grained Lock Skip List  | Isa |Done|
-| **Week 3**| Nov 25 - Dec 1   | - Project Milestone Report | Raghu|Done|
-|**Week 4** | Dec 2 - 5   | - Implement Lock-Free Skip List | Isa |In Progress|
+| **Week 3**| Nov 25 - Dec 1   | - Project Milestone Report | Raghu| Done|
+|**Week 4** | Dec 2 - 5   | - Implement Lock-Free Skip List | Isa | Done|
 || Dec 2 - 5      | - Implement Fine-Grained Lock Skip List  | Raghu |Done|
-|| Dec 2 - 5  | - Benchmarking Script |Raghu | In Progress|
-|| Dec 6 - 8        | - Benchmarking and Performance Analysis |Isa & Raghu||
-|**Week 5**| Dec 9 - 13        | - Poster |Isa & Raghu||
-| | Dec 9 - 15       | - Final Project Report |Isa & Raghu||
+|| Dec 2 - 5  | - Benchmarking Script |Raghu | Done|
+|| Dec 6 - 8        | - Benchmarking and Performance Analysis |Raghu| Done|
+|**Week 5**| Dec 9 - 13        | - Poster |Isa & Raghu| Done|
+| | Dec 9 - 15       | - Final Project Report |Isa & Raghu| Done|

@@ -11,6 +11,8 @@ Proposal: [Concurrent Skip List | Proposal](https://github.com/isahy042/concurre
 
 Milestone Report: [Concurrent Skip List | Project Milestone](https://github.com/isahy042/concurrent-skip-list/wiki/Project-Milestone)
 
+Final Report: [Concurrent Skip List | Final Report](https://github.com/isahy042/concurrent-skip-list/blob/main/15618_Final_Project.pdf)
+
 | **Week**  | **Dates**        | **Tasks**                                                                 | **Members**        | **Status**        |
 |-----------|------------------|---------------------------------------------------------------------------|--------------------|-------------------|
 | **Week 1**| Nov 11 - 13  | - Research Topic   | Isa & Raghu| Done|
